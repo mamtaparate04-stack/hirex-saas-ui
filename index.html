@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIREX | The Future of Hiring</title>
+    <meta name="description" content="A futuristic, premium hiring marketplace powered by AI. Find elite talent instantly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-background">
+        <div class="glow-orb purple-orb"></div>
+        <div class="glow-orb blue-orb"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">H</span>
+                <span class="logo-text">HIREX</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How it Works</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="login-btn guest-only">Log In</a>
+                <a href="#" class="btn btn-primary guest-only">Get Started</a>
+                <div class="user-profile auth-only" style="display: none;">
+                    <img src="" alt="Profile" class="user-avatar" id="nav-user-avatar">
+                    <span class="user-name" id="nav-user-name"></span>
+                    <button class="btn btn-outline btn-small" id="logout-btn">Log Out</button>
+                </div>
+            </div>
+            <button class="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge fade-up">
+                    <span class="badge-dot"></span>
+                    HIREX 2.0 is now live
+                </div>
+                <h1 class="hero-title fade-up" style="animation-delay: 0.1s;">
+                    The <span class="text-gradient">Future</span> of Elite Talent Acquisition.
+                </h1>
+                <p class="hero-subtitle fade-up" style="animation-delay: 0.2s;">
+                    Experience a frictionless, AI-driven marketplace designed for billion-dollar startups. Hire world-class talent in hours, not weeks.
+                </p>
+                <div class="hero-ctas fade-up" style="animation-delay: 0.3s;">
+                    <a href="#" class="btn btn-primary btn-large">Start Hiring Now</a>
+                    <a href="#" class="btn btn-secondary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        View Demo
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual fade-up" style="animation-delay: 0.4s;">
+                <div class="glass-panel dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mockup-title">hirex-dashboard</div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-sidebar">
+                            <div class="mockup-item"></div>
+                            <div class="mockup-item"></div>
+                            <div class="mockup-item"></div>
+                        </div>
+                        <div class="mockup-main">
+                            <div class="mockup-card profile-card">
+                                <div class="profile-avatar"></div>
+                                <div class="profile-info">
+                                    <div class="profile-name"></div>
+                                    <div class="profile-role"></div>
+                                </div>
+                                <div class="profile-match">98% Match</div>
+                            </div>
+                            <div class="mockup-card profile-card">
+                                <div class="profile-avatar"></div>
+                                <div class="profile-info">
+                                    <div class="profile-name"></div>
+                                    <div class="profile-role"></div>
+                                </div>
+                                <div class="profile-match">94% Match</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Floating Elements -->
+                <div class="floating-element glass-panel float-1">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    <span>Verified Expert</span>
+                </div>
+                <div class="floating-element glass-panel float-2">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Hired in 24h</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Partners -->
+    <section class="partners">
+        <div class="container">
+            <p class="partners-title fade-up">Trusted by innovative companies worldwide</p>
+            <div class="partners-grid fade-up" style="animation-delay: 0.1s;">
+                <div class="partner-logo">ACME Corp</div>
+                <div class="partner-logo">GlobalTech</div>
+                <div class="partner-logo">Quantum</div>
+                <div class="partner-logo">Nebula</div>
+                <div class="partner-logo">Apex</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Built for <span class="text-gradient">Performance</span></h2>
+                <p class="section-subtitle">Everything you need to scale your team with top-tier professionals seamlessly.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card glass-panel fade-up">
+                    <div class="feature-icon icon-blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                    </div>
+                    <h3 class="feature-title">AI-Powered Matching</h3>
+                    <p class="feature-desc">Our proprietary algorithm analyzes thousands of data points to find the perfect match for your role in seconds.</p>
+                </div>
+                <div class="feature-card glass-panel fade-up" style="animation-delay: 0.1s;">
+                    <div class="feature-icon icon-purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </div>
+                    <h3 class="feature-title">Global Talent Pool</h3>
+                    <p class="feature-desc">Access the top 1% of talent across 150+ countries. We handle the compliance, you focus on building.</p>
+                </div>
+                <div class="feature-card glass-panel fade-up" style="animation-delay: 0.2s;">
+                    <div class="feature-icon icon-blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3 class="feature-title">Verified Excellence</h3>
+                    <p class="feature-desc">Every candidate goes through a rigorous technical and behavioral vetting process before joining HIREX.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section id="how-it-works" class="how-it-works section">
+        <div class="container">
+            <div class="how-it-works-content">
+                <div class="section-header text-left fade-up">
+                    <h2 class="section-title">Frictionless from <br><span class="text-gradient">Start to Hire</span></h2>
+                    <p class="section-subtitle">We've reimagined the hiring process to be as simple as booking a flight.</p>
+                    
+                    <ul class="steps-list">
+                        <li class="step-item fade-up">
+                            <div class="step-number">01</div>
+                            <div class="step-info">
+                                <h4>Post your requirement</h4>
+                                <p>Define your role, required skills, and cultural preferences in our intuitive builder.</p>
+                            </div>
+                        </li>
+                        <li class="step-item fade-up" style="animation-delay: 0.1s;">
+                            <div class="step-number">02</div>
+                            <div class="step-info">
+                                <h4>Review curated matches</h4>
+                                <p>Receive a shortlist of 3-5 highly qualified, pre-vetted candidates within 48 hours.</p>
+                            </div>
+                        </li>
+                        <li class="step-item fade-up" style="animation-delay: 0.2s;">
+                            <div class="step-number">03</div>
+                            <div class="step-info">
+                                <h4>Interview & Onboard</h4>
+                                <p>Interview seamlessly via our platform and onboard with one click. We handle the paperwork.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="how-it-works-visual glass-panel fade-up">
+                    <div class="code-window">
+                        <div class="mockup-header">
+                            <div class="mockup-dots"><span></span><span></span><span></span></div>
+                            <div class="mockup-title">match_algorithm.js</div>
+                        </div>
+                        <div class="code-content">
+                            <span class="code-keyword">const</span> findPerfectMatch = <span class="code-keyword">async</span> (role) => {
+                                <br>&nbsp;&nbsp;<span class="code-keyword">const</span> pool = <span class="code-keyword">await</span> HIREX.getEliteTalent();
+                                <br>&nbsp;&nbsp;<span class="code-keyword">const</span> matches = pool.filter(candidate => {
+                                <br>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> (
+                                <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;candidate.skills.includes(role.reqs) &&
+                                <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;candidate.cultureFit > <span class="code-number">0.95</span>
+                                <br>&nbsp;&nbsp;&nbsp;&nbsp;);
+                                <br>&nbsp;&nbsp;});
+                                <br>&nbsp;&nbsp;<span class="code-keyword">return</span> matches.slice(<span class="code-number">0</span>, <span class="code-number">3</span>);
+                            <br>};
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section">
+        <div class="container">
+            <div class="cta-card glass-panel fade-up">
+                <div class="glow-orb cta-orb"></div>
+                <h2 class="cta-title">Ready to build your dream team?</h2>
+                <p class="cta-subtitle">Join hundreds of forward-thinking companies hiring on HIREX today.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-primary btn-large">Create Free Account</a>
+                    <a href="#" class="btn btn-outline btn-large">Talk to Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Inquiry Section -->
+    <section id="contact" class="contact-section section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Have an <span class="text-gradient">Inquiry?</span></h2>
+                <p class="section-subtitle">Get in touch with our team to discuss enterprise plans or specific hiring needs.</p>
+            </div>
+            
+            <div class="contact-form-container glass-panel fade-up" style="max-width: 600px; margin: 0 auto; padding: 40px;">
+                <form id="inquiry-form" class="auth-form">
+                    <div class="input-group">
+                        <input type="text" id="inquiry-name" placeholder="Your Name" class="auth-input" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="inquiry-email" placeholder="Your Work Email" class="auth-input" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="inquiry-message" placeholder="How can we help you?" class="auth-input" rows="4" style="resize: vertical;" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-purple">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">H</span>
+                        <span class="logo-text">HIREX</span>
+                    </a>
+                    <p class="footer-desc">The future of elite talent acquisition. Built for the world's most innovative teams.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <a href="#">Find Talent</a>
+                    <a href="#">For Developers</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Enterprise</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HIREX Inc. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    <a href="#" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div class="auth-modal-overlay" id="auth-modal">
+        <div class="auth-modal-container glass-panel">
+            <button class="close-modal-btn" id="close-modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            
+            <div class="auth-modal-header">
+                <div class="logo-icon modal-logo-icon">H</div>
+                <h2 class="auth-modal-title">Welcome back</h2>
+            </div>
+            
+            <form class="auth-form" id="email-login-form">
+                <div class="input-group">
+                    <input type="email" placeholder="yours@email.com" class="auth-input" required>
+                </div>
+                <button type="submit" class="btn btn-purple auth-submit-btn">Sign In</button>
+            </form>
+            
+            <div class="auth-divider">
+                <span>OR</span>
+            </div>
+            
+            <button class="btn btn-outline google-auth-btn" id="google-auth-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                Sign in with Google
+            </button>
+            
+            <p class="auth-modal-footer">
+                No account? <a href="#" class="signup-link">Sign Up &rarr;</a>
+            </p>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
